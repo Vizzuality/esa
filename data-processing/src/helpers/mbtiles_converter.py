@@ -138,6 +138,7 @@ class MBTilesConverterFactory:
         ".json": VectorConverter,
         ".gpkg": VectorConverter,
         ".kml": VectorConverter,
+        ".fgb": VectorConverter,  #FlatGeobuf
     }
 
     @classmethod

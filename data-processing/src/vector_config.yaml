@@ -836,7 +836,7 @@ layers:
     min_zoom: 10
     max_zoom: 16
   
-    # Dhaka River (Bangladesh) - FFF
+  # Dhaka River (Bangladesh) - FFF
 
   bgd_river_names:
     input_file: "../data/raw/FFF/Bangladesh/Layers_for_Impact_Sphere/RiverMorphology_Service3/RiverNames.shp"
@@ -844,3 +844,61 @@ layers:
     layer_name: "BGD_Rivers_Name"
     min_zoom: 6
     max_zoom: 14
+
+  # Madagascar Erosion - FFF
+  
+  mdg_erosion_AOI:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_1/AOI_selected_regions_with_labels.gpkg"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_AOI_labels.mbtiles"
+    layer_name: "MDG_Erosion_AOI_labels"
+    min_zoom: 0
+    max_zoom: 10
+
+  mdg_erosion_burnt_2023:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_2/GDA-FFF-005_Service1_Burnt_Areas_2023_3857.fgb"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_Burnt_2023.mbtiles"
+    layer_name: "MDG_Erosion_Burnt_Areas_2023"
+    min_zoom: 0
+    max_zoom: 7
+  
+  mdg_erosion_burnt_2024:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_2/GDA-FFF-005_Service1_Burnt_Areas_2024_3857.fgb"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_Burnt_2024.mbtiles"
+    layer_name: "MDG_Erosion_Burnt_Areas_2024"
+    min_zoom: 0
+    max_zoom: 6
+  
+  mdg_erosion_reforestation_2023:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_2/GDA-FFF-005_Service1_Reforest_Plots_intersection_BA_2023_3857.fgb"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_Reforest_2023.mbtiles"
+    layer_name: "MDG_Erosion_Reforest_2023"
+    min_zoom: 9
+    max_zoom: 16
+  
+  mdg_erosion_reforestation_2024:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_2/GDA-FFF-005_Service1_Reforest_Plots_intersection_BA_2024_3857.fgb"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_Reforest_2024.mbtiles"
+    layer_name: "MDG_Erosion_Reforest_2024"
+    min_zoom: 9
+    max_zoom: 16
+  
+  mdg_erosion_restoration_effort:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_3/GDA-FFF-0005_Service2_Reforestation_effort_monitoring.geojson"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_RestorationEffort.mbtiles"
+    layer_name: "MDG_Erosion_RestorationEffort"
+    min_zoom: 6
+    max_zoom: 16
+  
+  mdg_erosion_biomass_proxy:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_4/GDA-FFF-0005_Service3_Biomass_proxy_clean.geojson"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_BiomProxy.mbtiles"
+    layer_name: "MDG_Erosion_BiomProxy"
+    min_zoom: 7
+    max_zoom: 14
+  
+  mdg_erosion_veg_mask_2021:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_4/GDA-FFF-0005_Service3_VHR_based_vegetation_mask_2021.geojson"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_VegMask_2021.mbtiles"
+    layer_name: "MDG_Erosion_VegMask_2021"
+    min_zoom: 7
+    max_zoom: 15
