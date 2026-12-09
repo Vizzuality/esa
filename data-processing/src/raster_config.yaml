@@ -1380,3 +1380,13 @@ layers:
     output_file: "../data/processed/FFF/Bangladesh/Dhaka_River/Rasters/BGD_land_use_30m.tif"
     layer_name: "BGD_land_use_30m"
     max_zoom: 12
+  
+  # FCAS (Colombia) - FCS
+
+  col_landcover_2018:
+    base_path: "../data/raw/FCS/Colombia"
+    input_file: "S2A_MSIL2A_20181228T153611_N0211_R068_T18NTH_20181228T193539.tif"
+    style_file: "lulc_legend.qml"
+    output_file: "../data/processed/FCS/Colombia/Rasters/COL_landcover_2018.tif"
+    layer_name: "COL_landcover_2018"
+    max_zoom: 13
