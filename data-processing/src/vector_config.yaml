@@ -902,3 +902,10 @@ layers:
     layer_name: "MDG_Erosion_VegMask_2021"
     min_zoom: 7
     max_zoom: 15
+
+  mdg_erosion_diana_plantation:
+    input_file: "../data/raw/FFF/Madagascar/Erosion/Step_4/UTF-8DIANA_with_ID_32739_clean.geojson"
+    output_file: "../data/processed/FFF/Madagascar/Erosion/Vectors/MDG_Erosion_DianaPlantation.mbtiles"
+    layer_name: "MDG_Erosion_DianaPlantation"
+    min_zoom: 7
+    max_zoom: 15
