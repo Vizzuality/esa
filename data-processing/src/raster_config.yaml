@@ -1390,3 +1390,37 @@ layers:
     output_file: "../data/processed/FCS/Colombia/Rasters/COL_landcover_2018.tif"
     layer_name: "COL_landcover_2018"
     max_zoom: 13
+  
+  # Africa (Togo) - FFF
+
+  togo_building_roads_2023:
+    base_path: "../data/raw/FFF/Africa/Togo/Slide_2"
+    input_file: "inference_argmax_mosaic.tif"
+    style_file: "../inference_argmax_mosaic.qml"
+    output_file: "../data/processed/FFF/Africa/Togo/Rasters/Togo_Building_Roads_2023.tif"
+    layer_name: "Togo_Building_Roads_2023"
+    max_zoom: 16
+
+  togo_building_roads_2024:
+    base_path: "../data/raw/FFF/Africa/Togo/Slide_3"
+    input_file: "inference_argmax_mosaic.tif"
+    style_file: "../inference_argmax_mosaic.qml"
+    output_file: "../data/processed/FFF/Africa/Togo/Rasters/Togo_Building_Roads_2024.tif"
+    layer_name: "Togo_Building_Roads_2024"
+    max_zoom: 16
+
+  togo_VIIRS_night_light:
+    base_path: "../data/raw/FFF/Africa/Togo/Slide 4"
+    input_file: "GDA_Togo_VIIRS_GWR_2021-2025_100m_32631_log_saga_clipped_aoi_clipped.tif"
+    style_file: "viirs_nightlights.qml"
+    output_file: "../data/processed/FFF/Africa/Togo/Rasters/Togo_VIIRS_Night_Light.tif"
+    layer_name: "Togo_VIIRS_Night_Light"
+    max_zoom: 12
+
+  togo_electrificatiion:
+    base_path: "../data/raw/FFF/Africa/Togo/Slide_5"
+    input_file: "GDA_Togo_ML_downscaled_logistic_regression_probability_10m_2025_32631_aoi_clipped.tif"
+    style_file: "electrification_probability_style.qml"
+    output_file: "../data/processed/FFF/Africa/Togo/Rasters/Togo_Electrification.tif"
+    layer_name: "Togo_Electrification"
+    max_zoom: 12
