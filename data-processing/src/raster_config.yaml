@@ -1424,3 +1424,20 @@ layers:
     output_file: "../data/processed/FFF/Africa/Togo/Rasters/Togo_Electrification.tif"
     layer_name: "Togo_Electrification"
     max_zoom: 12
+
+  # Angola (Lubango) - Transport
+  angola_urban_extent_2024:
+    base_path: "../data/raw/Transport/Angola/UC3_angola/urban_extent_growth_characterisation"
+    input_file: "GDA-TI_UC3_Lubango_urban_extent_2024_landcover_characterisation.tif"
+    style_file: "urban_characterisation.qml"
+    output_file: "../data/processed/Transport/Angola/Rasters/Angola_UrbanExtent_2024.tif"
+    layer_name: "Angola_UrbanExtent_2024"
+    max_zoom: 14
+
+  angola_urban_growth_2016_2024:
+    base_path: "../data/raw/Transport/Angola/UC3_angola/urban_extent_growth_characterisation"
+    input_file: "GDA-TI_UC3_Lubango_urban_growth_2016to2024_landcover_characterisation.tif"
+    style_file: "urban_characterisation.qml"
+    output_file: "../data/processed/Transport/Angola/Rasters/Angola_UrbanGrowth_2016_2024.tif"
+    layer_name: "Angola_UrbanGrowth_2016_2024"
+    max_zoom: 14

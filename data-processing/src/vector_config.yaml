@@ -909,3 +909,60 @@ layers:
     layer_name: "MDG_Erosion_DianaPlantation"
     min_zoom: 7
     max_zoom: 15
+
+  # Angola (Lubango) - Transport
+  angola_driving_travel_time_schools:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/Travel_time_filtered_by_urban_extent/GDA-TI_UC3_Lubango_driving_travel_time_estimation_from_schools_and_college_filtered_by_2024_urban_extent.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_DrivingTravelTime_Schools.mbtiles"
+    layer_name: "Angola_DrivingTravelTime_Schools"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_driving_travel_time_marketplace:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/Travel_time_filtered_by_urban_extent/GDA-TI_UC3_Lubango_driving_travel_time_estimation_from_praca_mutundo_marketplace_filtered_by_2024_urban_extent.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_DrivingTime_Marketplace.mbtiles"
+    layer_name: "Angola_DrivingTime_Marketplace"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_walking_travel_time_schools:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/Travel_time_filtered_by_urban_extent/GDA-TI_UC3_Lubango_walking_travel_time_estimation_from_schools_and_college_filtered_by_2024_urban_extent.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_WalkingTravelTime_Schools.mbtiles"
+    layer_name: "Angola_WalkingTravelTime_Schools"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_walking_travel_time_marketplace:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/Travel_time_filtered_by_urban_extent/GDA-TI_UC3_Lubango_walking_travel_time_estimation_from_praca_mutundo_marketplace_filtered_by_2024_urban_extent.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_WalkingTime_Marketplace.mbtiles"
+    layer_name: "Angola_WalkingTime_Marketplace"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_poi_schools_colleges:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/Travel_time_filtered_by_urban_extent/GDA-TI_UC3_Lubango_POI_schools_and_colleges.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_POI_SchoolsColleges.mbtiles"
+    layer_name: "Angola_POI_SchoolsColleges"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_road_network_2024:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/road_network_inventory_for_2024/GDA-TI_UC3_Lubango_2016_2024_road_network_inventory_v2.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_RoadNetwork_2024.mbtiles"
+    layer_name: "Angola_RoadNetwork_2024"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_aoi_lubango:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/aoi_lubango_city_espg32733.shp"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_AOI_Lubango.mbtiles"
+    layer_name: "Angola_AOI_Lubango"
+    min_zoom: 6
+    max_zoom: 14
+
+  angola_main_road_en280:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/main_road2_EN280_epsg322733.shp"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_MainRoad_EN280.mbtiles"
+    layer_name: "Angola_MainRoad_EN280"
+    min_zoom: 6
+    max_zoom: 14
