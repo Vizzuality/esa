@@ -966,3 +966,10 @@ layers:
     layer_name: "Angola_MainRoad_EN280"
     min_zoom: 6
     max_zoom: 14
+
+  angola_poi_marketplace:
+    input_file: "../data/raw/Transport/Angola/UC3_angola/Travel_time_filtered_by_urban_extent/praca_mutundo_marketplace.gpkg"
+    output_file: "../data/processed/Transport/Angola/Vectors/Angola_POI_Marketplace.mbtiles"
+    layer_name: "Angola_POI_Marketplace"
+    min_zoom: 6
+    max_zoom: 14
