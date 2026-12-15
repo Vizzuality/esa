@@ -1441,3 +1441,29 @@ layers:
     output_file: "../data/processed/Transport/Angola/Rasters/Angola_UrbanGrowth_2016_2024.tif"
     layer_name: "Angola_UrbanGrowth_2016_2024"
     max_zoom: 14
+
+ # Kenya - FM
+  kenya_tree_cover:
+    base_path: "../data/raw/FM/Kenya/TC"
+    input_file: "GDA_Forest_KEN_TC_SEN2_10m_20251008_2020_2020_32737_1_0.tif"
+    style_file: "TC_stable_symbology_QGIS.qml"
+    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_Tree_Cover.tif"
+    layer_name: "Kenya_Tree_Cover"
+    max_zoom: 12
+  
+  kenya_tree_cover_density:
+    base_path: "../data/raw/FM/Kenya/TCD"
+    input_file: "GDA_Forest_KEN_TCD_SEN2_10m_20251008_2020_2020_32737_1_0_resampled.tif"
+    style_file: "TCD_symbology_10classes_QGIS.qml"
+    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_Tree_Cover_Density.tif"
+    layer_name: "Kenya_Tree_Cover_Density"
+    max_zoom: 12
+
+  kenya_tree_cover_disturbance:
+    base_path: "../data/raw/FM/Kenya/TCDM"
+    input_file: "GDA_Forest_KEN_TCDMradar_Sen1_10m_MMU_DDR_2020-2025_1_0.tif"
+    style_file: "GDA_Forest_KEN_TCDM_Raster_LookUp_Symbology_2020_2025.qml"
+    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_Tree_Cover_Disturbance.tif"
+    layer_name: "Kenya_Tree_Cover_Disturbance"
+    max_zoom: 12  
+
