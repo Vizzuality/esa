@@ -1002,3 +1002,25 @@ layers:
     layer_name: "Congo_ZingaCorridor"
     min_zoom: 6
     max_zoom: 14
+
+  # Malawi - Transport
+  malawi_road_railway_network:
+    input_file: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_road_network_inventory_v2/GDA-TI_MALAWI_Road_Network_railway_inventory_v2.shp"
+    output_file: "../data/processed/Transport/Malawi/Vectors/Malawi_RoadRailwayNetwork.mbtiles"
+    layer_name: "Malawi_RoadRailwayNetwork"
+    min_zoom: 6
+    max_zoom: 14
+
+  malawi_road_flood_frequency:
+    input_file: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_max_extent_flood/GDA-TI_Malawi_road_flood_frequency.gpkg"
+    output_file: "../data/processed/Transport/Malawi/Vectors/Malawi_RoadFloodFrequency.mbtiles"
+    layer_name: "Malawi_RoadFloodFrequency"
+    min_zoom: 6
+    max_zoom: 14
+
+  malawi_poi_restore_road:
+    input_file: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_Malawi_POI/GDA-TI_Malawi_POI_polygons_restore_road_project.shp"
+    output_file: "../data/processed/Transport/Malawi/Vectors/Malawi_POI_RestoreRoad.mbtiles"
+    layer_name: "Malawi_POI_RestoreRoad"
+    min_zoom: 6
+    max_zoom: 14

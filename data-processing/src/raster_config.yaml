@@ -1516,3 +1516,52 @@ layers:
     output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_ZingaWaterDepth.tif"
     layer_name: "Congo_Zinga_WaterDepth"
     max_zoom: 15
+
+  # Malawi - Transport
+  malawi_water_occurrence:
+    base_path: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_Malawi_Water_occurence"
+    input_file: "GDA-TI_Malawi_Water_occurence_2024.tif"
+    style_file: "water_occurence_percentage_continuous.qml"
+    output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_WaterOccurrence.tif"
+    layer_name: "Malawi_WaterOccurrence"
+    max_zoom: 11
+
+  malawi_flood_jan2022:
+    base_path: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_max_extent_flood"
+    input_file: "GDA-TI_Malawi_max_extent_flood_jan2022_v2.tif"
+    style_file: "flood_detection.qml"
+    output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_FloodExtent_Jan2022.tif"
+    layer_name: "Malawi_FloodExtent_Jan2022"
+    max_zoom: 11
+
+  malawi_flood_mar2019:
+    base_path: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_max_extent_flood"
+    input_file: "GDA-TI_Malawi_max_extent_flood_mar2019.tif"
+    style_file: "flood_detection.qml"
+    output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_FloodExtent_Mar2019.tif"
+    layer_name: "Malawi_FloodExtent_Mar2019"
+    max_zoom: 11
+
+  malawi_flood_mar2022:
+    base_path: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_max_extent_flood"
+    input_file: "GDA-TI_Malawi_max_extent_flood_mar2022.tif"
+    style_file: "flood_detection.qml"
+    output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_FloodExtent_Mar2022.tif"
+    layer_name: "Malawi_FloodExtent_Mar2022"
+    max_zoom: 11
+
+  malawi_flood_mar2023:
+    base_path: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_max_extent_flood"
+    input_file: "GDA-TI_Malawi_max_extent_flood_mar2023_v2.tif"
+    style_file: "flood_detection.qml"
+    output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_FloodExtent_Mar2023.tif"
+    layer_name: "Malawi_FloodExtent_Mar2023"
+    max_zoom: 11
+
+  malawi_flood_octnov2023:
+    base_path: "../data/raw/Transport/Malawi/UC3_malawi/GDA-TI_max_extent_flood"
+    input_file: "GDA-TI_Malawi_max_extent_flood_octnov2023.tif"
+    style_file: "flood_detection.qml"
+    output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_FloodExtent_OctNov2023.tif"
+    layer_name: "Malawi_FloodExtent_OctNov2023"
+    max_zoom: 11
