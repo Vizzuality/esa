@@ -1450,7 +1450,7 @@ layers:
     output_file: "../data/processed/FM/Kenya/Rasters/Kenya_Tree_Cover.tif"
     layer_name: "Kenya_Tree_Cover"
     max_zoom: 12
-  
+
   kenya_tree_cover_density:
     base_path: "../data/raw/FM/Kenya/TCD"
     input_file: "GDA_Forest_KEN_TCD_SEN2_10m_20251008_2020_2020_32737_1_0_resampled.tif"
@@ -1491,3 +1491,28 @@ layers:
     output_file: "../data/processed/FM/South_Sudan/Rasters/Sudan_Tree_Cover_Disturbance.tif"
     layer_name: "Sudan_Tree_Cover_Disturbance"
     max_zoom: 11
+
+  # Congo (Ubangi) - Transport
+  congo_riverbed_change:
+    base_path: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261207-20261214_IABG/GSWL_recalculated_S2_DRCongo_1985to2024"
+    input_file: "GSWL_recalculated_S2_DRCongo_1985to2024_clip.tif"
+    style_file: "GSWL_recalculated_S2_DRCongo_1985to2024_clip2.qml"
+    output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_RiverbedChange_1985_2024.tif"
+    layer_name: "Congo_RiverbedChange1985_2024"
+    max_zoom: 11
+
+  congo_flood_depth_100yr:
+    base_path: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261208_eGeos/1°Delivery Congo/RIVER FLOOD MODELLING DELIVERY/2. RIVER FLOOD MODELLING/100yr_new"
+    input_file: "01_Depth (Max).Terrain.fabdem_hecras_100yrrp.tif"
+    style_file: "01_Depth (Max).Terrain.fabdem_hecras_100yrrp.qml"
+    output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_FloodDepth_100yr.tif"
+    layer_name: "Congo_FloodDepth_100yr"
+    max_zoom: 14
+
+  congo_zinga_water_depth:
+    base_path: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261207-20261214_IABG/ZingaRocks_S2_estimatedWaterDepth"
+    input_file: "pred_S2_L2A_T34NBK_5m_sisr_2017_to_2024_represent_waterDepth_clip.tif"
+    style_file: "pred_S2_L2A_T34NBK_5m_sisr_2017_to_2024_represent_waterDepth.tif.qml"
+    output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_ZingaWaterDepth.tif"
+    layer_name: "Congo_Zinga_WaterDepth"
+    max_zoom: 15
