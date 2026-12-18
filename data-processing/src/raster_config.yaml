@@ -1565,3 +1565,29 @@ layers:
     output_file: "../data/processed/Transport/Malawi/Rasters/Malawi_FloodExtent_OctNov2023.tif"
     layer_name: "Malawi_FloodExtent_OctNov2023"
     max_zoom: 11
+
+  # Bangladesh - FM
+  
+  bgd_tree_cover_density:
+    base_path: "../data/raw/FM/Bangladesh/Tree_cover_loss/01_TreeCoverDensity_2020"
+    input_file: "GDA_Forest_BGD_TCD_SEN2_10m_20250808_2020_2020_32646_1_0_resampled.tif"
+    style_file: "GDA_Forest_TCD_QGIS_symbology.qml"
+    output_file: "../data/processed/FM/Bangladesh/Rasters/BGD_Tree_Cover_Density.tif"
+    layer_name: "BGD_Tree_Cover_Density"
+    max_zoom: 11
+  
+  bgd_mangrove_extent_2020:
+    base_path: "../data/raw/FM/Bangladesh/Tree_cover_loss/04a_MangroveVegetationExtent_2020"
+    input_file: "Mangroves_2020_BGD.tif"
+    style_file: "Mangroves_2024_BGD_legend.qml"
+    output_file: "../data/processed/FM/Bangladesh/Rasters/BGD_Mngr_Extent_2020.tif"
+    layer_name: "BGD_Mngr_Extent_2020"
+    max_zoom: 13
+
+  bgd_tree_cover_disturbance:
+    base_path: "../data/raw/FM/Bangladesh/Tree_cover_loss/03_TreeCoverDistrubanceMonitoring-radar_2018_2024"
+    input_file: "GDA_Forest_BGD_TCDMradar_Sen1_10m_MMU_DDR_2018-2024_1_0_resampled.tif"
+    style_file: "GDA_Forest_BGD_Raster_TCDM_Look up table 2018-01-01--2025-01-01.qml"
+    output_file: "../data/processed/FM/Bangladesh/Rasters/BGD_Tree_Cover_Disturbance.tif"
+    layer_name: "BGD_Tree_Cover_Disturbance"
+    max_zoom: 11
