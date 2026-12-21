@@ -1024,3 +1024,103 @@ layers:
     layer_name: "Malawi_POI_RestoreRoad"
     min_zoom: 6
     max_zoom: 14
+  
+    # Amazon - Transport 
+
+  amazon_madeira_river_poligons:
+    input_file: "../data/raw/TI/Amazon/data/MadeiraRiver_polygons/processed_pred_S2B_20230926_L2A_T19MES_5m_sisr_20250114_112958_polygon.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadeiraRiverPolygons.mbtiles"
+    layer_name: "Amazon_MadeiraRiverPolygons"
+    min_zoom: 6
+    max_zoom: 14
+  
+  amazon_madeira_river_lines:
+    input_file: "../data/raw/TI/Amazon/data/MadeiraRiver_centerlines_width/processed_pred_S2B_20230926_L2A_T19MES_5m_sisr_20250114_112958_width.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadeiraRiverLines.mbtiles"
+    layer_name: "Amazon_MadeiraRiverLines"
+    min_zoom: 6
+    max_zoom: 14
+
+  amazon_port_location:
+    input_file: "../data/raw/TI/Amazon/data/Port Location/All_ports_docks_old_new_point.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_PortLocation.mbtiles"
+    layer_name: "Amazon_PortLocation"
+    min_zoom: 6
+    max_zoom: 14
+
+  amazon_river_steady_egde:
+    input_file: "../data/raw/TI/Amazon/data/MadeiraRiver_steady_edge/change_amazon_MadeiraRiver_stableEdgesSmoothedSkeleton2.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_RiverSteadyEdge.mbtiles"
+    layer_name: "Amazon_RiverSteadyEdge"
+    min_zoom: 6
+    max_zoom: 14
+  
+  amazon_leticia_water_extent:
+    input_file: "../data/raw/TI/Amazon/data/Leticia_water_extent/02_Inundation Boundary (Max Value_0)_100y.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_LeticiaWaterExtent.mbtiles"
+    layer_name: "Amazon_LeticiaWaterExtent"
+    min_zoom: 8
+    max_zoom: 15
+  
+  amazon_leticia_buildings:
+    input_file: "../data/raw/TI/Amazon/data/Leticia_damage_assessment/17_resbuildings_dmgassessment_AOI1_amazon100yrRP.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_LeticiaBuildings.mbtiles"
+    layer_name: "Amazon_LeticiaBuildings"
+    min_zoom: 8
+    max_zoom: 15
+  
+  amazon_leticia_no_buildings:
+    input_file: "../data/raw/TI/Amazon/data/Leticia_damage_assessment/10_no17_resbuildings_dmgassessment_AOI1_amazon100yrRP.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_LeticiaNoBuildings.mbtiles"
+    layer_name: "Amazon_LeticiaNoBuildings"
+    min_zoom: 8
+    max_zoom: 15
+  
+  amazon_leticia_roads:
+    input_file: "../data/raw/TI/Amazon/data/Leticia_damage_assessment/20_road_dmg_assessment_aoi1_amazon_100yrrp.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_LeticiaRoads.mbtiles"
+    layer_name: "Amazon_LeticiaRoads"
+    min_zoom: 8
+    max_zoom: 15
+  
+  amazon_madeira_river_network:
+    input_file: "../data/raw/TI/Amazon/data/Madeira_HydroRIVERS/06_MadeiraRiverNetwork.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadeiraRiverNetwork.mbtiles"
+    layer_name: "Amazon_MadeiraRiverNetwork"
+    min_zoom: 5
+    max_zoom: 10
+
+  amazon_madeira_river:
+    input_file: "../data/raw/TI/Amazon/data/Madeira_HydroRIVERS/07_MadeiraRiver.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadeiraRiver.mbtiles"
+    layer_name: "Amazon_MadeiraRiver"
+    min_zoom: 5
+    max_zoom: 10
+  
+  amazon_mamore_river:
+    input_file: "../data/raw/TI/Amazon/data/Madeira_HydroRIVERS/08_MamoreRiver.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MamoreRiver.mbtiles"
+    layer_name: "Amazon_MamoreRiver"
+    min_zoom: 5
+    max_zoom: 10
+  
+  amazon_madrededios_river:
+    input_file: "../data/raw/TI/Amazon/data/Madeira_HydroRIVERS/09_RioMadreDeDiosRiver.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadreDeDiosRiver.mbtiles"
+    layer_name: "Amazon_MadreDeDiosRiver"
+    min_zoom: 5
+    max_zoom: 10
+  
+  amazon_madeira_points:
+    input_file: "../data/raw/TI/Amazon/data/Madeira_HydroRIVERS/10_MadeiraPoints.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadeiraRiverPoints.mbtiles"
+    layer_name: "Amazon_MadeiraRiverPoints"
+    min_zoom: 5
+    max_zoom: 10
+
+  amazon_madeira_basin:
+    input_file: "../data/raw/TI/Amazon/data/Madeira_HydroBASINS/05_MadeiraBasinBoundary.shp"
+    output_file: "../data/processed/Transport/Amazon/Vectors/Amazon_MadeiraBasin.mbtiles"
+    layer_name: "Amazon_MadeiraBasin"
+    min_zoom: 5
+    max_zoom: 10

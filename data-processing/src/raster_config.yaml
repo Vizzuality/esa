@@ -1591,3 +1591,21 @@ layers:
     output_file: "../data/processed/FM/Bangladesh/Rasters/BGD_Tree_Cover_Disturbance.tif"
     layer_name: "BGD_Tree_Cover_Disturbance"
     max_zoom: 11
+
+  # Amazon - Transport 
+  
+  amazon_madeira_riverbed_change:
+    base_path: "../data/raw/TI/Amazon/data/MadeiraRiver_riverbed_change"
+    input_file: "change_amazon_MadeiraRiver_3classes_S2tilesExtent.tif"
+    style_file: "change_amazon_MadeiraRiver_3classes_S2tilesExtent.qml"
+    output_file: "../data/processed/Transport/Amazon/Rasters/Amazon_MadeiraRiverbedChange.tif"
+    layer_name: "Amazon_MadeiraRiverbedChange"
+    max_zoom: 14
+
+  amazon_leticia_water_depth:
+    base_path: "../data/raw/TI/Amazon/data/Leticia_water_depth"
+    input_file: "01_Depth (Max).Terrain.DEM_merge_32719_fill_.tif"
+    style_file: "01_Depth (Max).Terrain.DEM_merge_32719_fill_.qml"
+    output_file: "../data/processed/Transport/Amazon/Rasters/Amazon_LeticiaWaterDepth.tif"
+    layer_name: "Amazon_LeticiaWaterDepth"
+    max_zoom: 14
