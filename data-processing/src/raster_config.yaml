@@ -1452,20 +1452,20 @@ layers:
     max_zoom: 12
 
   kenya_tree_cover_density:
-    base_path: "../data/raw/FM/Kenya/TCD"
-    input_file: "GDA_Forest_KEN_TCD_SEN2_10m_20251008_2020_2020_32737_1_0_resampled.tif"
-    style_file: "TCD_symbology_10classes_QGIS.qml"
-    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_Tree_Cover_Density.tif"
-    layer_name: "Kenya_Tree_Cover_Density"
+    base_path: "../data/raw/FM/Kenya/KEN/TCD"
+    input_file: "GDA_Forest_KEN_TCD_SEN2_10m_20251008_2020_2020_32737_1_0.tif"
+    style_file: "TCD_symbology_10classes_QGIS_transparent.qml"
+    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_TCD_v2.tif"
+    layer_name: "Kenya_TCD_v2"
     max_zoom: 12
 
   kenya_tree_cover_disturbance:
-    base_path: "../data/raw/FM/Kenya/TCDM"
-    input_file: "GDA_Forest_KEN_TCDMradar_Sen1_10m_MMU_DDR_2020-2025_1_0.tif"
-    style_file: "GDA_Forest_KEN_TCDM_Raster_LookUp_Symbology_2020_2025.qml"
-    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_Tree_Cover_Disturbance.tif"
-    layer_name: "Kenya_Tree_Cover_Disturbance"
-    max_zoom: 12
+    base_path: "../data/raw/FM/Kenya/KEN/TCDM"
+    input_file: "GDA_Forest_KEN_TCDMradar_Sen1_10m_MMU_DDR_2020-2025_1_0_clip.tif"
+    style_file: "GDA_Forest_KEN_TCDM_Raster_LookUp_Symbology_2020_2025_transparent.qml"
+    output_file: "../data/processed/FM/Kenya/Rasters/Kenya_TCDM.tif"
+    layer_name: "Kenya_TCDM"
+    max_zoom: 16
 
  # South Sudan - FM
   sudan_tree_cover:
@@ -1479,22 +1479,22 @@ layers:
   sudan_tree_cover_density:
     base_path: "../data/raw/FM/South_Sudan/TCD"
     input_file: "GDA_Forest_SSD_TCD_SEN2_10m_20250728_2020_2020_32636_1_0_resampled.tif"
-    style_file: "TCD_10classes_symbology_QGIS_0_1.qml"
-    output_file: "../data/processed/FM/South_Sudan/Rasters/Sudan_Tree_Cover_Density.tif"
-    layer_name: "Sudan_Tree_Cover_Density"
-    max_zoom: 10
+    style_file: "TCD_10classes_symbology_QGIS_0_1_transparent.qml"
+    output_file: "../data/processed/FM/South_Sudan/Rasters/Sudan_TCD.tif"
+    layer_name: "Sudan_TCD"
+    max_zoom: 13
 
   sudan_tree_cover_disturbance:
     base_path: "../data/raw/FM/South_Sudan/TCDM"
-    input_file: "GDA_Forest_TCDM_SSD_10m_2019_2024_v1.tif"
-    style_file: "GDA_Forest_TCDM_LayerSytle_QGIS_0_1.qml"
-    output_file: "../data/processed/FM/South_Sudan/Rasters/Sudan_Tree_Cover_Disturbance.tif"
-    layer_name: "Sudan_Tree_Cover_Disturbance"
-    max_zoom: 11
+    input_file: "GDA_Forest_TCDM_SSD_10m_2019_2024_v1_resampled.tif"
+    style_file: "GDA_Forest_SSD_TCDM_Raster_LookUp_Symbology_2019_2025_transparent.qml"
+    output_file: "../data/processed/FM/South_Sudan/Rasters/Sudan_TCDM.tif"
+    layer_name: "Sudan_TCDM"
+    max_zoom: 13
 
   # Congo (Ubangi) - Transport
   congo_riverbed_change:
-    base_path: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261207-20261214_IABG/GSWL_recalculated_S2_DRCongo_1985to2024"
+    base_path: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Ubangi_riverbed_change"
     input_file: "GSWL_recalculated_S2_DRCongo_1985to2024_clip.tif"
     style_file: "GSWL_recalculated_S2_DRCongo_1985to2024_clip2.qml"
     output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_RiverbedChange_1985_2024.tif"
@@ -1502,7 +1502,7 @@ layers:
     max_zoom: 11
 
   congo_flood_depth_100yr:
-    base_path: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261208_eGeos/1°Delivery Congo/RIVER FLOOD MODELLING DELIVERY/2. RIVER FLOOD MODELLING/100yr_new"
+    base_path: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Betou_water_depth"
     input_file: "01_Depth (Max).Terrain.fabdem_hecras_100yrrp.tif"
     style_file: "01_Depth (Max).Terrain.fabdem_hecras_100yrrp.qml"
     output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_FloodDepth_100yr.tif"
@@ -1510,9 +1510,9 @@ layers:
     max_zoom: 14
 
   congo_zinga_water_depth:
-    base_path: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261207-20261214_IABG/ZingaRocks_S2_estimatedWaterDepth"
+    base_path: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Zinga_water_level_ranges"
     input_file: "pred_S2_L2A_T34NBK_5m_sisr_2017_to_2024_represent_waterDepth_clip.tif"
-    style_file: "pred_S2_L2A_T34NBK_5m_sisr_2017_to_2024_represent_waterDepth.tif.qml"
+    style_file: "pred_S2_L2A_T34NBK_5m_sisr_2017_to_2024_represent_waterDepth_clip.qml"
     output_file: "../data/processed/Transport/Central Africa/Congo/Rasters/Congo_ZingaWaterDepth.tif"
     layer_name: "Congo_Zinga_WaterDepth"
     max_zoom: 15

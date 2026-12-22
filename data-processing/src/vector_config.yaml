@@ -976,28 +976,28 @@ layers:
 
   # Congo (Ubangi) - Transport
   congo_flood_buildings_100yr:
-    input_file: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261208_eGeos/1°Delivery Congo/RIVER FLOOD MODELLING DELIVERY/3. DAMAGE_ASSESSMENT_OUTPUTS/100yrp/01_buildings_100yrp.shp"
+    input_file: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Betou_damage_assessment/01_buildings_100yrp.shp"
     output_file: "../data/processed/Transport/Central Africa/Congo/Vectors/Congo_FloodBuildings_100yr.mbtiles"
     layer_name: "Congo_FloodBuildings_100yr"
     min_zoom: 6
     max_zoom: 14
 
   congo_flood_roads_100yr:
-    input_file: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261208_eGeos/1°Delivery Congo/RIVER FLOOD MODELLING DELIVERY/3. DAMAGE_ASSESSMENT_OUTPUTS/100yrp/02_roads_100yrp.shp"
+    input_file: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Betou_damage_assessment/02_roads_100yrp.shp"
     output_file: "../data/processed/Transport/Central Africa/Congo/Vectors/Congo_FloodRoads_100yr.mbtiles"
     layer_name: "Congo_FloodRoads_100yr"
     min_zoom: 6
     max_zoom: 14
 
   congo_zinga_rock_sand_classification:
-    input_file: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261207-20261214_IABG/ZingaRocks_RocksSand_VHRclassification_extremeLowLevel/Zinga_allRockSandVegGeneral_20250214_clip.shp"
+    input_file: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Zinga_rocks/Zinga_allRockSandVegGeneral_20250214_clip.shp"
     output_file: "../data/processed/Transport/Central Africa/Congo/Vectors/Congo_ZingaRockSandClass.mbtiles"
     layer_name: "Congo_ZingaRockSandClass"
     min_zoom: 6
     max_zoom: 14
 
   congo_zinga_corridor:
-    input_file: "../data/raw/Transport/Central Africa/UC4_Congo/data_20261207-20261214_IABG/ZingaRocks_AreaToAvoid/Zinga_RemoveCorridor_20250214_clip.shp"
+    input_file: "../data/raw/Transport/Central Africa/UC4_Congo_v2/data/Zinga_rocks_obstacles/Zinga_RemoveCorridor_20250214_clip.shp"
     output_file: "../data/processed/Transport/Central Africa/Congo/Vectors/Congo_ZingaCorridor.mbtiles"
     layer_name: "Congo_ZingaCorridor"
     min_zoom: 6
